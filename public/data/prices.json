@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:59:07.578Z",
+  "generated_at": "2026-12-20T17:39:44.048Z",
   "tc": 3.35,
   "sources_active": {
     "ebay": true,
@@ -28,7 +28,7 @@
           "samples": 1
         }
       },
-      "updated_at": "2026-12-20T08:59:03.064Z"
+      "updated_at": "2026-12-20T17:39:39.534Z"
     },
     "194735337354": {
       "market_price_soles": 24.41,
@@ -51,7 +51,7 @@
           "samples": 5
         }
       },
-      "updated_at": "2026-12-20T08:59:03.566Z"
+      "updated_at": "2026-12-20T17:39:40.036Z"
     },
     "194735337118": {
       "market_price_soles": 22.1,
@@ -74,13 +74,13 @@
           "samples": 4
         }
       },
-      "updated_at": "2026-12-20T08:59:04.069Z"
+      "updated_at": "2026-12-20T17:39:40.539Z"
     },
     "194735337132": {
       "market_price_soles": 49.76,
       "market_price_usd": 14.85,
       "low_soles": 19.9,
-      "high_soles": 53.57,
+      "high_soles": 97.12,
       "retail_soles": 23.42,
       "premium_pct": 112,
       "trend": "flat",
@@ -94,18 +94,18 @@
         "wheelcollectors": {
           "median_soles": 50.22,
           "median_usd": 14.99,
-          "samples": 5
+          "samples": 4
         }
       },
-      "updated_at": "2026-12-20T08:59:04.571Z"
+      "updated_at": "2026-12-20T17:39:41.041Z"
     },
     "194735337170": {
-      "market_price_soles": 29.73,
-      "market_price_usd": 8.87,
+      "market_price_soles": 25.54,
+      "market_price_usd": 7.62,
       "low_soles": 8.9,
       "high_soles": 53.57,
       "retail_soles": 20.07,
-      "premium_pct": 48,
+      "premium_pct": 27,
       "trend": "flat",
       "confidence": "medium",
       "sources": {
@@ -115,12 +115,12 @@
           "samples": 5
         },
         "wheelcollectors": {
-          "median_soles": 36.82,
-          "median_usd": 10.99,
+          "median_soles": 30.12,
+          "median_usd": 8.99,
           "samples": 4
         }
       },
-      "updated_at": "2026-12-20T08:59:05.072Z"
+      "updated_at": "2026-12-20T17:39:41.542Z"
     },
     "194735262946": {
       "market_price_soles": 44.04,
@@ -143,7 +143,7 @@
           "samples": 4
         }
       },
-      "updated_at": "2026-12-20T08:59:05.574Z"
+      "updated_at": "2026-12-20T17:39:42.043Z"
     },
     "194735337316": {
       "market_price_soles": 24.41,
@@ -166,15 +166,15 @@
           "samples": 2
         }
       },
-      "updated_at": "2026-12-20T08:59:06.075Z"
+      "updated_at": "2026-12-20T17:39:42.544Z"
     },
     "194735337194": {
-      "market_price_soles": 24.41,
-      "market_price_usd": 7.29,
+      "market_price_soles": 39.07,
+      "market_price_usd": 11.66,
       "low_soles": 13.9,
-      "high_soles": 53.57,
+      "high_soles": 113.87,
       "retail_soles": 26.77,
-      "premium_pct": -9,
+      "premium_pct": 46,
       "trend": "flat",
       "confidence": "medium",
       "sources": {
@@ -184,12 +184,12 @@
           "samples": 5
         },
         "wheelcollectors": {
-          "median_soles": 30.12,
-          "median_usd": 8.99,
+          "median_soles": 53.57,
+          "median_usd": 15.99,
           "samples": 4
         }
       },
-      "updated_at": "2026-12-20T08:59:06.577Z"
+      "updated_at": "2026-12-20T17:39:43.046Z"
     },
     "194735337255": {
       "market_price_soles": 34.91,
@@ -212,7 +212,7 @@
           "samples": 5
         }
       },
-      "updated_at": "2026-12-20T08:59:07.077Z"
+      "updated_at": "2026-12-20T17:39:43.547Z"
     },
     "194735337187": {
       "market_price_soles": 28.16,
@@ -235,7 +235,7 @@
           "samples": 3
         }
       },
-      "updated_at": "2026-12-20T08:59:07.578Z"
+      "updated_at": "2026-12-20T17:39:44.048Z"
     }
   },
   "cars": [
