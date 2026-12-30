@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T20:41:46.017Z",
+  "generated_at": "2026-12-30T02:25:25.990Z",
   "tc": 3.35,
   "sources_active": {
     "ebay": true,
@@ -28,7 +28,7 @@
           "samples": 1
         }
       },
-      "updated_at": "2026-12-29T20:41:41.502Z"
+      "updated_at": "2026-12-30T02:25:21.478Z"
     },
     "194735337354": {
       "market_price_soles": 31.91,
@@ -51,7 +51,7 @@
           "samples": 5
         }
       },
-      "updated_at": "2026-12-29T20:41:42.004Z"
+      "updated_at": "2026-12-30T02:25:21.980Z"
     },
     "194735337118": {
       "market_price_soles": 76.76,
@@ -74,7 +74,7 @@
           "samples": 4
         }
       },
-      "updated_at": "2026-12-29T20:41:42.506Z"
+      "updated_at": "2026-12-30T02:25:22.482Z"
     },
     "194735337132": {
       "market_price_soles": 38.85,
@@ -97,7 +97,7 @@
           "samples": 3
         }
       },
-      "updated_at": "2026-12-29T20:41:43.008Z"
+      "updated_at": "2026-12-30T02:25:22.984Z"
     },
     "194735337170": {
       "market_price_soles": 39.07,
@@ -120,7 +120,7 @@
           "samples": 4
         }
       },
-      "updated_at": "2026-12-29T20:41:43.510Z"
+      "updated_at": "2026-12-30T02:25:23.485Z"
     },
     "194735262946": {
       "market_price_soles": 40.36,
@@ -143,7 +143,7 @@
           "samples": 4
         }
       },
-      "updated_at": "2026-12-29T20:41:44.012Z"
+      "updated_at": "2026-12-30T02:25:23.987Z"
     },
     "194735337316": {
       "market_price_soles": 24.41,
@@ -166,7 +166,7 @@
           "samples": 2
         }
       },
-      "updated_at": "2026-12-29T20:41:44.513Z"
+      "updated_at": "2026-12-30T02:25:24.488Z"
     },
     "194735337194": {
       "market_price_soles": 38.69,
@@ -189,7 +189,7 @@
           "samples": 4
         }
       },
-      "updated_at": "2026-12-29T20:41:45.015Z"
+      "updated_at": "2026-12-30T02:25:24.989Z"
     },
     "194735337255": {
       "market_price_soles": 33.41,
@@ -212,21 +212,21 @@
           "samples": 5
         }
       },
-      "updated_at": "2026-12-29T20:41:45.516Z"
+      "updated_at": "2026-12-30T02:25:25.490Z"
     },
     "194735337187": {
-      "market_price_soles": 21.88,
-      "market_price_usd": 6.53,
+      "market_price_soles": 21.13,
+      "market_price_usd": 6.31,
       "low_soles": 17.9,
       "high_soles": 53.57,
       "retail_soles": 23.42,
-      "premium_pct": -7,
+      "premium_pct": -10,
       "trend": "flat",
       "confidence": "medium",
       "sources": {
         "ebay": null,
         "koban": {
-          "median_soles": 24.9,
+          "median_soles": 22.9,
           "samples": 5
         },
         "wheelcollectors": {
@@ -235,7 +235,7 @@
           "samples": 3
         }
       },
-      "updated_at": "2026-12-29T20:41:46.017Z"
+      "updated_at": "2026-12-30T02:25:25.990Z"
     }
   },
   "cars": [
